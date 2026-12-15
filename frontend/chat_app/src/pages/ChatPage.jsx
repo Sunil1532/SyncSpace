@@ -3,8 +3,7 @@ import { useParams } from 'react-router-dom';
 import { io } from 'socket.io-client';
 import { FaPhone, FaVideo, FaTimes, FaMicrophoneSlash, FaMicrophone, FaStopCircle, FaVideoSlash } from 'react-icons/fa';
 
-const API_BASE_URL = 'https://chatverse-8ka6.onrender.com';
-const SOCKET_URL = 'https://chatverse-8ka6.onrender.com';
+import { API_BASE_URL, SOCKET_URL } from '../config.js';
 
 export default function ChatPage() {
   const { roomId } = useParams();

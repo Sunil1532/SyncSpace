@@ -2,11 +2,9 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaUserAlt, FaLock, FaEye, FaEyeSlash, FaPaperPlane } from 'react-icons/fa';
-const BASE_URL =
-  import.meta.env.MODE === "production"
-    ? "https://chatverse-8ka6.onrender.com/api/auth"
-    : "http://localhost:5000/api/auth";
- // Relative path so Vercel handles it via vercel.json
+import { API_BASE_URL } from '../config.js';
+
+const BASE_URL = `${API_BASE_URL}/api/auth`;
 
 export default function Auth() {
   const [isLogin, setIsLogin] = useState(true);
@@ -70,7 +68,7 @@ export default function Auth() {
         transition={{ duration: 0.6 }}
       >
         <h2 className="text-3xl font-bold mb-6 text-center text-white drop-shadow">
-          {isLogin ? "Login to ChatVerse" : "Join ChatVerse"}
+          {isLogin ? "Login to SyncSpace" : "Join SyncSpace"}
         </h2>
 
         <div className="mb-4 relative">

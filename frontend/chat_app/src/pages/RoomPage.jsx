@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-// ✅ Replaced localhost with Render deployment URL
-const BASE_URL = 'https://chatverse-8ka6.onrender.com/api/rooms';
+import { API_BASE_URL } from '../config.js';
+
+const BASE_URL = `${API_BASE_URL}/api/rooms`;
 
 export default function RoomPage() {
   const [rooms, setRooms] = useState([]);

@@ -16,7 +16,7 @@ export default function Landing() {
           <FaRocketchat className="animate-bounce" />
         </div>
         <h1 className="text-5xl font-extrabold mb-4 drop-shadow-lg">
-          Welcome to <span className="text-yellow-300">ChatVerse</span>
+          Welcome to <span className="text-yellow-300">SyncSpace</span>
         </h1>
         <p className="text-xl mb-8 text-gray-200 max-w-md mx-auto">
           Connect, chat, and share with your friends in real-time.

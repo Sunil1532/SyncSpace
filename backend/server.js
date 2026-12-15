@@ -48,7 +48,7 @@ const io = new Server(server, {
 // ✅ Now use the socket handler!
 socketHandler(io);
 app.get('/', (req, res) => {
-  res.send('✅ ChatVerse Backend is running!');
+  res.send('✅ SyncSpace Backend is running!');
 });
 
 const PORT = process.env.PORT || 5001;
